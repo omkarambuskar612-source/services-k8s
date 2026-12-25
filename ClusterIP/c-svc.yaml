@@ -8,4 +8,4 @@ spec:
     app: ci
   ports:
     - port: 80
-      target: 80
+      targetPort: 80
