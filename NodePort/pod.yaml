@@ -10,4 +10,3 @@ spec:
       image: tomcat:latest
       ports:
         - containerPort: 8080
-
